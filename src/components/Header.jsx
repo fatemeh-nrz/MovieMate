@@ -1,5 +1,5 @@
 
-const Header = () => {
+export const Header = () => {
   return (
     <div>
       Header
@@ -7,4 +7,4 @@ const Header = () => {
   )
 }
 
-export default Header
+  

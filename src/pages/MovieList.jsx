@@ -1,5 +1,5 @@
 
-const MovieList = () => {
+export const MovieList = () => {
   return (
     <div>
       MovieList
@@ -7,4 +7,3 @@ const MovieList = () => {
   )
 }
 
-export default MovieList

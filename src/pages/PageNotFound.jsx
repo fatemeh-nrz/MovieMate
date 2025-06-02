@@ -1,5 +1,5 @@
 
-const PageNotFound = () => {
+export const PageNotFound = () => {
   return (
     <div>
       PageNotFound
@@ -7,4 +7,3 @@ const PageNotFound = () => {
   )
 }
 
-export default PageNotFound

@@ -1,5 +1,5 @@
 
-const Search = () => {
+export const Search = () => {
   return (
     <div>
       Search
@@ -7,4 +7,3 @@ const Search = () => {
   )
 }
 
-export default Search
