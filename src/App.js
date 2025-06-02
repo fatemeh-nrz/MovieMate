@@ -1,10 +1,13 @@
+import { Fragment } from 'react';
 import './App.css';
-
+import { Header ,Footer} from './components';
 function App() {
   return (
-    <div className="App">
-    <h1>helloo </h1>
-    </div>
+    <Fragment>
+<Header />
+<Footer/>
+    </Fragment>
+    
   );
 }
 
